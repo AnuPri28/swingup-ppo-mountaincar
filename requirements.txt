@@ -1,0 +1,25 @@
+# SwingUp: PPO Agent for MountainCarContinuous-v0
+# ML Final Project — AAU Klagenfurt
+#
+# Install with:  pip install -r requirements.txt
+# For Colab:     run Cell 1 of the notebook (handles everything automatically)
+
+# ── Core RL environment ───────────────────────────────────────────────────────
+gymnasium[classic-control]>=0.29.0   # MountainCarContinuous-v0 environment
+
+# ── Deep learning ─────────────────────────────────────────────────────────────
+torch>=2.0.0                         # neural network, autograd, optimizer
+
+# ── Numerical & plotting ──────────────────────────────────────────────────────
+numpy>=1.24.0                        # array operations, GAE computation
+matplotlib>=3.7.0                    # reward curve and training plots
+
+# ── Video recording (needed in Colab / headless environments) ─────────────────
+pyvirtualdisplay>=3.0                # virtual display for rendering without a screen
+# Note: also requires system packages:
+#   Linux:  sudo apt-get install xvfb ffmpeg
+#   Mac:    brew install ffmpeg
+
+# ── Notebook environment (optional — only if running locally) ─────────────────
+# jupyter>=1.0.0
+# ipython>=8.0.0
